@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket</title>
+    <style>
+        body{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bat Ball Stump Game</h1>
+        <!-- WITH THE FUNCTION -->
+    <button
+    onclick="
+    let computerChoice = generateComputerChoice();
+    let resultMsg = getResult('Bat',computerChoice);
+    alertMsg('Bat', computerChoice, resultMsg);
+    "
+    >Bat</button>
+
+
+    <button
+    onclick="
+     computerChoice = generateComputerChoice();
+     resultMsg = getResult('Ball',computerChoice);
+     alertMsg('Ball', computerChoice, resultMsg);
+    ">Ball</button>
+
+
+
+    <button 
+    onclick="
+    computerChoice = generateComputerChoice();
+    resultMsg = getResult('Stump',computerChoice);
+    alertMsg('Stump', computerChoice, resultMsg);
+    
+  "
+  >Stump</button>
+
+
+
+  <script>
+    function  generateComputerChoice (){
+        // It generates the random number between 0 and 3...
+    let randomNumber = Math.random()*3;
+    console.log(randomNumber);
+    let computerChoice;
+    if( randomNumber >= 0 && randomNumber<=1){
+        return 'Bat';
+    }
+    else if( randomNumber>=1 && randomNumber<=2){
+        
+        return 'Ball';
+    }
+    else{
+        return 'stump';
+    }
+
+    }
+    // Function for the result Msg...
+//     function generateResult(userChoice, computerChoice){
+//         let result;
+//         if(userChoice==='Bat'){
+//           if(computerChoice ===`Bat`){
+//          result= "It's A Tie";
+//     }
+//     else if (computerChoice ===`Stump `){
+//         result= "Computer has Won.";
+//     }
+//     else if(computerChoice===` Ball `){
+//         result= "User won.";
+//     }return console.log(result);
+//     }
+    
+//     else if(userChoice==='Ball'){
+//          if(computerChoice ===`Ball`){
+//         return `It's A Tie`;
+//     }
+//     else if (computerChoice ===`Bat `){
+//         return `Computer has Won.`;
+//     }
+//     else if(computerChoice===` Stump `){
+//         return `User won.`;
+//     }
+
+//     }
+//     else{
+//         if(computerChoice ===`Stump`){
+//         return `It's A Tie`;
+//     }
+//     else if (computerChoice ===`Ball `){
+//         return `Computer has Won.`;
+//     }
+//     else if(computerChoice===` Bat `){
+//         return `User won.`;
+//     }
+//     }
+// }
+
+
+
+
+ function getResult(userMove, computerMove) {
+      if (userMove === 'Bat') {
+        if (computerMove === 'Ball') {
+          return 'User won.';
+        } else if (computerMove === 'Bat') {
+          return `It's a tie`;
+        } else if (computerMove === 'Stump') {
+          return 'Computer has won';
+        }
+      } else if (userMove === 'Ball') {
+        if (computerMove === 'Ball') {
+          return `It's a tie`;
+        } else if (computerMove === 'Bat') {
+          return 'Computer has won';
+        } else if (computerMove === 'Stump') {
+          return 'User won.';
+        }
+      } else {
+        if (computerMove === 'Ball') {
+          return 'Computer has won';
+        } else if (computerMove === 'Bat') {
+          return 'User won.';
+        } else if (computerMove === 'Stump') {
+          return `It's a tie`;
+        }
+      }
+    }
+
+    function alertMsg(userMove, computerMove, result){
+        alert(`User Choice is ${userMove}. Computer Choice is ${computerMove}. ${result}`);
+    }
+  </script>
+    
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practiceExercise4_1</title>
+    <link rel="stylesheet" href="css/practiceExercise4_1.css">
+</head>
+<body>
+    <button id="bag-button" onclick="currentitem++;
+     document.querySelector(`#cart-summary`).innerText=`Your bag has ${currentitem} items`;" >Add to Bag</button>
+
+    <button id="wish-button" onclick="currentitem--;
+     document.querySelector(`#cart-summary`).innerText=`Your bag has ${currentitem} items`;">Move to Wishlist</button>
+
+    <button id="sale-button" onclick="currentitem +=2;
+     document.querySelector(`#cart-summary`).innerText=`Your bag has ${currentitem} items`;">Add 1+1 sale Item</button>
+
+    <h1 id="cart-summary"></h1>
+
+    <script>
+        let currentitem = 0;
+        
+        document.querySelector("#cart-summary").innerText=`Your bag has ${currentitem} items`;
+    </script>
+</body>
+</html>

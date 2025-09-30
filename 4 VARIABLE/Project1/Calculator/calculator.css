@@ -1,0 +1,41 @@
+
+body{
+    background-color: crimson;
+}
+#name{
+    margin-top:70px;
+    text-align: center;
+}
+
+#calculator{
+
+    border: 2px solid rgb(17, 16, 16);
+    width: 200px;
+   margin-left: 575px;
+   
+    border-radius: 7px;
+    background-color: rgb(113, 207, 245);
+    
+}
+
+#display{
+     border: 1px solid rgb(17, 16, 16);
+    margin: 10px;
+    font-size: 25px;
+    width: 85%;
+
+}
+.calculator-button{
+    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.button{
+     border: 1px solid rgb(17, 16, 16);
+    width: 50px;
+    height: 45px;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 3px;
+}
